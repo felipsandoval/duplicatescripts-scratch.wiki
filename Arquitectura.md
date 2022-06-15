@@ -1,0 +1,1 @@
+A continuación, se explicará a nivel general el flujo de funcionamiento del programa. El script a ejecutar es program.py y de allí se irán concatenando llamadas a los otros scripts, duplicatescripts.py, most_frequent_blocks.py, statistics.py y finalmente, cluster.py
