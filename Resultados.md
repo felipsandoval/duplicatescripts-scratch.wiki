@@ -2,9 +2,9 @@
 
 `-- STARTING DUPLICATESCRIPTS.PY SCRIPT --`
 
-`Looking for duplicate blocks in (FILENAME)`
+`Looking for duplicate blocks in` **(nombre del archivo)**
 
-`Minimum number of blocks:  X`
+`Minimum number of blocks:  X` **número de bloques mínimos para ser considerado como duplicado**
 
 `XX total blocks found`
 `XX total blocks ignored`
