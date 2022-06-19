@@ -1,2 +1,2 @@
 -----
-**duplicatescripts-scratch** por [Felipe Sandoval](https://github.com/felipsandoval): [[Wiki](https://github.com/felipsandoval/duplicatescripts-scratch/wiki)] [[Repo](https://github.com/felipsandoval/duplicatescripts-scratch)]
+**duplicatescripts-scratch** por [Felipe Sandoval](https://github.com/felipsandoval)  [[Wiki](https://github.com/felipsandoval/duplicatescripts-scratch/wiki)] [[Repo](https://github.com/felipsandoval/duplicatescripts-scratch)]
