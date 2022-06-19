@@ -1,5 +1,6 @@
 [[Inicio|Home]]
 
 ## Capítulos
-0 [[Presentación y Objetivos]]
-1 [[UNITEST]])
+1 [[Presentación y Objetivos]]
+2 [[Funcionamiento]])
+3 [[UNITTEST]])
