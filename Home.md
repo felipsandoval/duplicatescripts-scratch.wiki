@@ -1,1 +1,1 @@
-Bienvenido a la wiki de [https://github.com/felipsandoval/duplicatescripts-scratch](duplicatescripts-scratch)
+Bienvenido a la wiki de [duplicatescripts-scratch](https://github.com/felipsandoval/duplicatescripts-scratch)
