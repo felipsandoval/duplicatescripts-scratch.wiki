@@ -8,6 +8,4 @@
 
 2 [[Funcionamiento]]
 
-3 [[UNITTEST]]
-
-4 [[Visualización de resultados]]
+3 [[Visualización de resultados]]
