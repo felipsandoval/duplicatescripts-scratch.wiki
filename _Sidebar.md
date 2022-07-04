@@ -4,8 +4,6 @@
 
 0 [[Uso]]
 
-1 [[Presentación y Objetivos]]
+1 [[Funcionamiento]]
 
-2 [[Funcionamiento]]
-
-3 [[Visualización de resultados]]
+2 [[Visualización de resultados]]
