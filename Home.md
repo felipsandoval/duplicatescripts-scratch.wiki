@@ -11,6 +11,10 @@ Este código está inspirado en el código de David Roldán del siguiente reposi
 # Otros proyectos de Scratch
 ## Dr. Scratch
 
+drScratch es una herramienta analítica que evalúa proyectos de Scratch en una variedad de áreas computacionales para brindar retroalimentación sobre aspectos como la abstracción, el pensamiento lógico, la sincronización, la paralelización, el control de flujo, la interactividad del usuario y la representación de datos. Este analizador es una herramienta útil para evaluar proyectos personales o, incluso, los de alumnos de Scratch.
+
+Puede probar una versión beta de drScratch en http://drscratch.org
+
 # Repositorio
 
 # Licencia
