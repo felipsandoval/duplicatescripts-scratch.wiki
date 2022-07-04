@@ -55,8 +55,16 @@ Para finalizar se ejecuta la función finalize que genera tres ficheros de tipo 
 
 * “filename”-sprite.json: Contendr´a las cadena de bloques mas repetidos por objeto.
 * “filename”-project.json: Contendr´a las cadena de bloques mas repetidos en todo el programa.
-* “filename”-custom.json: Contendr´a informaci´on relevante sobre los bloques personalizadoss presente en cada script, adem´as del recuento de llamadas.
+* “filename”-custom.json: Contendrá informaci´on relevante sobre los bloques personalizadoss presente en cada script, adem´as del recuento de llamadas.
 
 # most_frequent_blocks.py
 
-Este script toma como argumento un fichero JSON e itera sobre sus elementos para buscar y contabilizar los opcodes de los bloques que m´as se repiten. Luego, ordena los bloques por frecuencia de uso y los guarda en un nuevo archivo JSON: blocks.json donde le asigna un caracter a cada bloque según su frecuencia de repetición. Al bloque mas repetido le corresponde la primera letra del abecedario y así sucesivamente completando la cadena de caracteres definida en la variable _characters_. 
+Este script toma como argumento un fichero JSON e itera sobre sus elementos para buscar y contabilizar los opcodes de los bloques que m´as se repiten. Luego, ordena los bloques por frecuencia de uso y los guarda en un nuevo archivo JSON: blocks.json donde le asigna un caracter a cada bloque según su frecuencia de repetición. Al bloque mas repetido le corresponde la primera letra del abecedario y así sucesivamente completando la cadena de caracteres definida en la variable _characters_.
+
+# statistics.py
+
+Este script analiza los ficheros JSON generados por el código de duplicateScripts.py con ayuda de los módulos counter, defaultdict y json. Luego, la función **json2dna ** carga el contenido del fichero blocks.json en el diccionario _blocks dict_ y, a continuación, define la variable _characters_ que contiene todos los caracteres posibles. La función itera sobre cada elemento de la lista de duplicados y si el elemento no está en el diccionario del blocks.json, se le asigna un nuevo caracter a dicho bloque. Luego, se añade al diccionario de scripts, cada secuencia de bloques con los caracteres correspondientes asignados en blocks dict. Luego se a˜nade el elemento al final de la lista block list. Finalmente, la lista block list se convierte en una cadena y se a˜nade a la lista scripts.
+
+# cluster.py
+
+El algoritmo que se emplea es el algoritmo de propagaci´on por afinidad es un algoritmo de aprendizaje autom´atico que se utiliza para encontrar patrones ocultos en datos no estructurados. Se basa en la idea de que los datos que se parecen a unos pocos puntos de datos son más probable que sean similares a otros puntos de datos. El algoritmo se ejecuta en iteraciones, en cada iteración, se seleccionan algunos puntos de datos y se les asignan etiquetas. Luego, el algoritmo busca otros puntos de datos que se parezcan a los puntos de datos etiquetados y les asigna las mismas etiquetas. El algoritmo continúa iterando hasta que todos los puntos de datos hayan sido etiquetados. El código de este script importa la función de levenshtein de la biblioteca distance y la función Counter de la biblioteca collections. Luego, define una función llamada **json2dna **  que toma como argumento un archivo JSON y devuelve los scripts como caracteres. En la función main, el código convierte los scripts en una matriz y luego usa la función de levenshtein para calcular la similitud entre los scripts. Finalmente, el código imprime los resultados del clustering.
