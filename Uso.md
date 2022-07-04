@@ -2,7 +2,7 @@
 
 `pip install -r requirements.txt`
 
-Módulos necesarios especificados en [requirements.txt](https://github.com/felipsandoval/duplicatescripts-scratch/blob/master/DuplicateScripts/requirements.txt)
+Módulos necesarios especificados en [requirements.txt](https://github.com/felipsandoval/duplicatescripts-scratch/blob/master/DuplicateScripts/requirements.txt). También se ignoran las marcas de control: **END_LOOP**, **END_IF** y **END_ELSE_IF**.
 
 # Ejecución de programa:
 
