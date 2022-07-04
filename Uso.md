@@ -10,6 +10,6 @@ Módulos necesarios especificados en [requirements.txt](https://github.com/felip
 
 -i (OPCIONAL): Ignora bloques especificados en [IgnoreBlocks.txt](https://github.com/felipsandoval/duplicatescripts-scratch/blob/master/DuplicateScripts/IgnoreBlocks.txt)
 
-# Ejecución de test unitarios:
+# Ejecución de test unitarios
 
 `python -m unittest discover`
