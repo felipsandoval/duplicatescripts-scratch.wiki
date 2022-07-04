@@ -2,6 +2,8 @@
 
 `-- STARTING DUPLICATESCRIPTS.PY SCRIPT --`
 
+`/// IGNORING BLOCKS ACTIVATED ///` **(En caso indicar el argumento opcional)**
+
 `Looking for duplicate blocks in` **(nombre del archivo)**
 
 `Minimum number of blocks:  X` **número de bloques mínimos para ser considerado como duplicado**
