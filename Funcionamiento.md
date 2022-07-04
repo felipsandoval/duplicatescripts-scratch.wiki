@@ -15,26 +15,34 @@ El contenido del JSON se recorrería como un diccionario, empezando por la clave
 Todos los tipos de bloques suelen tener una estructura similar pero no todos sus campos son relevantes. Las claves como **opcode**, **parent**, **next** y **topLevel** son esenciales para la organización y extracción de datos. Otras claves, como inputs y mutation no aparecen en todos los tipos de bloques, sin embargo, son igualmente imprescindibles para obtener el orden correcto del conjunto de scripts. Es importante enfatizar que el Block ID es un valor único por bloque, totalmente independiente del opcode. A continuación, se enumeran los casos genéricos y particulares considerados:
 
 1. Si el valor de topLevel es True significa que el elemento es el primer bloque de mi script. En este caso el valor de la clave parent es null.
+
 2. Si el valor de topLevel es False significa que el elemento no es el primer bloque. En este caso el valor de la clave parent contiene el Block ID del bloque superior.
+
 3. La clave de opcode siempre tendr´a como valor un string con el nombre de ese bloque.
+
 4. El valor de next puede ser un string con el Block ID del siquiente bloque o puede ser null. En este ´ultimo caso, puede ser porque es el ´ultimo elemento del script, porque es un bloque de control (control repeat, control forever) o porque es un bloque definido por el usuario (custom block).
+
 5. Dentro del valor inputs se encuentra otra clave llamada substack que contiene los elementos internos de los bloques de control (control repeat, control forever, control if, control repeat until y control if else). Este valor es exclúsivo de este tipo de bloques.
+
 6. Para el caso especial del bloque control if else el valor substack2 contiene una lista con la secuencia de bloques internas en el hilo condicional.
+
 7. Se añaden las siguientes marcas de control al finalizar los siguientes bloques:
 * Marca **“END IF”** al final de la primera condición de los bloques control if, control repeat until y control if else.
 * Marca **“END ELSE”** al final de la segunda condición del bloque control if else.
 * Marca **“END LOOP”** al final de todos los bloques de control.
 
 Para los bloques personalizados por el usuario, los custom blocks, se tienen en cuenta los tres siguientes casos:
+
 1. Para elementos con opcode cuyo valor sea procedures prototype:
 * Su clave next tendrá siempre null como valor.
 * Su clave parent tiene como valor el block ID de procedures definition.
-* Su clave topLevel tendrá siempre false como valor.
-En su clave mutation se encuentra tanto el nombre de la función, como los argumentos y sus respectivos valores.
+* Su clave topLevel tendrá siempre false como valor. En su clave mutation se encuentra tanto el nombre de la función, como los argumentos y sus respectivos valores.
+
 2. Para elementos con opcode cuyo valor sea procedures definition:
 * Su clave parent tendrá siempre null como valor.
 * Su clave topLevel tendrá siempre true como valor.
 * En su clave inputs se encuentra la sucesión de bloques que conforman mi custom block.
+
 3. Para elementos con opcode cuyo valor sea procedures call:
 * En su clave mutation se encuentra el nombre de la función lo que permitirá contabilizar el número de llamadas.
 
@@ -42,3 +50,13 @@ Uno de los principales problemas al momento de analizar el JSON ha sido ordenar 
 
 Una vez se tiene todos los bloques de cada sprite ordenados se procede a obtener los bloques duplicados. Esto se logra gracias a la funci´on find dups, que toma como argumento una lista de bloques. Puede ser, exclusiva para los bloques de cada objeto (_intra-sprite_)o para todos los
 bloques del proyecto (_project-wide_). La función hace uso de la clase sequenceMatcher para comparar, palabra a palabra, cada bloque entre sí y devolver una lista con los bloque que más se repitan en cada iteración.
+
+Para finalizar se ejecuta la función finalize que genera tres ficheros de tipo JSON.
+
+* “filename”-sprite.json: Contendr´a las cadena de bloques mas repetidos por objeto.
+* “filename”-project.json: Contendr´a las cadena de bloques mas repetidos en todo el programa.
+* “filename”-custom.json: Contendr´a informaci´on relevante sobre los bloques personalizadoss presente en cada script, adem´as del recuento de llamadas.
+
+# most_frequent_blocks.py
+
+Este script toma como argumento un fichero JSON e itera sobre sus elementos para buscar y contabilizar los opcodes de los bloques que m´as se repiten. Luego, ordena los bloques por frecuencia de uso y los guarda en un nuevo archivo JSON: blocks.json donde le asigna un caracter a cada bloque según su frecuencia de repetición. Al bloque mas repetido le corresponde la primera letra del abecedario y así sucesivamente completando la cadena de caracteres definida en la variable _characters_. 
