@@ -18,9 +18,9 @@ Todos los tipos de bloques suelen tener una estructura similar pero no todos sus
 
 2. Si el valor de topLevel es False significa que el elemento no es el primer bloque. En este caso el valor de la clave parent contiene el Block ID del bloque superior.
 
-3. La clave de opcode siempre tendr´a como valor un string con el nombre de ese bloque.
+3. La clave de opcode siempre tendrá como valor un string con el nombre de ese bloque.
 
-4. El valor de next puede ser un string con el Block ID del siquiente bloque o puede ser null. En este ´ultimo caso, puede ser porque es el ´ultimo elemento del script, porque es un bloque de control (control repeat, control forever) o porque es un bloque definido por el usuario (custom block).
+4. El valor de next puede ser un string con el Block ID del siquiente bloque o puede ser null. En este último caso, puede ser porque es el último elemento del script, porque es un bloque de control (control repeat, control forever) o porque es un bloque definido por el usuario (custom block).
 
 5. Dentro del valor inputs se encuentra otra clave llamada substack que contiene los elementos internos de los bloques de control (control repeat, control forever, control if, control repeat until y control if else). Este valor es exclúsivo de este tipo de bloques.
 
@@ -55,7 +55,7 @@ Para finalizar se ejecuta la función finalize que genera tres ficheros de tipo 
 
 * “filename”-sprite.json: Contendrá las cadena de bloques mas repetidos por objeto.
 * “filename”-project.json: Contendrá las cadena de bloques mas repetidos en todo el programa.
-* “filename”-custom.json: Contendrá informaci´on relevante sobre los bloques personalizadoss presente en cada script, además del recuento de llamadas.
+* “filename”-custom.json: Contendrá información relevante sobre los bloques personalizadoss presente en cada script, además del recuento de llamadas.
 
 # most_frequent_blocks.py
 
