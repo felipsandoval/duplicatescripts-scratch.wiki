@@ -10,4 +10,4 @@
 
 3 [[UNITTEST]]
 
-4 [[Resultados]]
+4 [[Visualización de resultados]]
