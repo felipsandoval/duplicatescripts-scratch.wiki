@@ -31,8 +31,11 @@
 
 `10 most common:`
 `XX times`
+
 	`BLOCK NAME `
+
 	`BLOCK NAME`
+
 	`...`
 
 `Different blocks: XX`
@@ -42,7 +45,9 @@
 
 `10 most common:`
 `XXX times`
+
 	`BLOCK NAME`
+
 	`BLOCK NAME`
 	`...`
 
