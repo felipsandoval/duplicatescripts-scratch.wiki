@@ -9,12 +9,19 @@
 `Minimum number of blocks:  X` **número de bloques mínimos para ser considerado como duplicado**
 
 `XX total blocks found`
+
 `XX total blocks ignored`
+
 `XX total scripts found`
+
 `XX total sprites found`
+
 `XX intra-sprite duplicate scripts found`
+
 `XX project-wide duplicate scripts found`
+
 `XX custom blocks found in all project`
+
 `XX custom blocks calls found in all project`
 
 `-- END OF DUPLICATESCRIPTS.PY SCRIPT --`
