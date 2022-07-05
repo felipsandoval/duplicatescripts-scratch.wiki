@@ -17,7 +17,13 @@ Puede probar una versión beta de drScratch en http://drscratch.org
 
 # Repositorio
 
+https://github.com/felipsandoval/duplicatescripts-scratch
+
 # Licencia
+
+![attribution-share-alike-creative-commons-license](https://user-images.githubusercontent.com/19685850/177265036-1f1da712-e5ee-4e9e-8a99-12a367651d7e.png)
+
+Licensed under a [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
 
 # Créditos
 
