@@ -1,9 +1,16 @@
-[[Inicio|Home]]
+### English
+- [[Home]]
+- [[Architecture & How It Works|Architecture-&-How-It-Works]]
+- [[Usage Guide|Usage-Guide]]
+- [[Sample Output & Formats|Sample-Output-&-Formats]]
 
-## Análisis de clonado y abstracción en Scratch
+### Español
+- [[Inicio|Home#español]]
+- [[Funcionamiento]]
+- [[Uso]]
+- [[Visualización de resultados|Visualización-de-resultados]]
 
-0 [[Uso]]
-
-1 [[Funcionamiento]]
-
-2 [[Visualización de resultados]]
+---
+- [Repository](https://github.com/felipsandoval/duplicatescripts-scratch)
+- [MIT License](https://github.com/felipsandoval/duplicatescripts-scratch/blob/master/LICENSE)
+- [Upstream Fork](https://github.com/davidrol6/duplicatescripts-scratch)
